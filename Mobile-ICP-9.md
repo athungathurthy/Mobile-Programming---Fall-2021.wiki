@@ -15,7 +15,7 @@
 
 * Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6ecce13b-7258-4f86-9957-add1009ef1df
 
-* Wiki Link: 
+* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-9
 
 
 # Developing Pizza Ordering Application for android
