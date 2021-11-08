@@ -13,7 +13,7 @@
 
 * Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-athungathurthy
 
-* Video Link: 
+* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8ebe63c1-0e16-4e8a-9985-adda00334ffa
 
 * Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-10
 
