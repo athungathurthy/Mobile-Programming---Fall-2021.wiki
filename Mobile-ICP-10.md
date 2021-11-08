@@ -56,6 +56,7 @@ API endpoint: https://earthquake.usgs.gov/fdsnws/event/1/
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.09.19%20PM.png)
 
 **Outputs:**
+
 **1.The following image refers to the list of EarthQuakes on the main screen.**
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.10.02%20PM.png)
 
