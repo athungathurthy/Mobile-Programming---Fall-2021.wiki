@@ -15,7 +15,7 @@
 
 * Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a6e59d0e-2a7b-4687-9861-adef00af9289
 
-* Wiki Link: 
+* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-12
 
 ***
 In this ICP, we are working on SQLite and Firebase databases and their CRUD operations.
