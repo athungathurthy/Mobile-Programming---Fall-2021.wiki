@@ -1,22 +1,5 @@
 # WIKI FOR ICP 12
 
-* ICP Group 31
-* Name: Apurva Thungathurthy
-* Email: atn92@umsystem.edu
-# My partner
-
-* Partner Name: Jayanth Golla
-* Partner Email: gjw6k@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP12-gjw6k
-
-# My Report, Source code, and video links :
-
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP12-athungathurthy
-
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a6e59d0e-2a7b-4687-9861-adef00af9289
-
-* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-12
-
 ***
 In this ICP, we are working on SQLite and Firebase databases and their CRUD operations.
 
