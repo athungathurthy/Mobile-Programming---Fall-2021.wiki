@@ -1,21 +1,5 @@
 # WIKI FOR ICP 13
 
-* ICP Group 31
-* Name: Apurva Thungathurthy
-* Email: atn92@umsystem.edu
-# My partner
-
-* Partner Name: Jayanth Golla
-* Partner Email: gjw6k@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP13-gjw6k
-
-# My Report, Source code, and video links :
-
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP13-athungathurthy
-
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6355295d-1a72-4481-8a1f-adf600a269f3
-
-* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-13
 ***
 **This ICP is about understanding the Speech to Text and Text to Speech Application.**
 
