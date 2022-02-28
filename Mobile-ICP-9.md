@@ -1,23 +1,5 @@
 # WIKI FOR ICP 9
 
-* ICP Group 31
-* Name: Apurva Thungathurthy
-* Email: atn92@umsystem.edu
-# My partner
-
-* Partner Name: Jayanth Golla
-* Partner Email: gjw6k@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-gjw6k
-
-# My Report, Source code, and video links :
-
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-athungathurthy
-
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6ecce13b-7258-4f86-9957-add1009ef1df
-
-* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-9
-
-
 # Developing Pizza Ordering Application for android
 
 For Creating an App we can use Android Studio
