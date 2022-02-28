@@ -1,21 +1,5 @@
 # WIKI FOR ICP 14
 
-* ICP Group 31
-* Name: Apurva Thungathurthy
-* Email: atn92@umsystem.edu
-# My partner
-
-* Partner Name: Jayanth Golla
-* Partner Email: gjw6k@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP14-gjw6k
-
-# My Report, Source code, and video links :
-
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP14-athungathurthy
-
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a99e608e-c0c8-4a46-ad6b-adfd002f1ccb
-
-* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-14
 
 ****
 
