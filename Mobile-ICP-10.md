@@ -1,24 +1,5 @@
 # WIKI FOR ICP 10
 
-* ICP Group 31
-* Name: Apurva Thungathurthy
-* Email: atn92@umsystem.edu
-# My partner
-
-* Partner Name: Jayanth Golla
-* Partner Email: gjw6k@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-gjw6k
-
-# My Report, Source code, and video links :
-
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-athungathurthy
-
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8ebe63c1-0e16-4e8a-9985-adda00334ffa
-
-* Wiki Link: https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-10
-
-***
-
 # Developing earthquake information application for Android
 In this lesson, I have learned different concepts like Restful Services, fetching JSON data from APIs, parsing the JSON data, handling errors, using the Async, and usage of List View.
 # Task
