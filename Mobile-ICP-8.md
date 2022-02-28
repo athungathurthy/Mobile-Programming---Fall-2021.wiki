@@ -1,15 +1,5 @@
 **Welcome to ICP8**
 
-**ICP Group:** 31
-
-**Github Link:** https://github.com/UMKC-APL-WebMobileProgramming/ICP8-athungathurthy
-
-**Video Link:** https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=17984fa2-46ee-4c46-885f-adcb00e7c457
-
-**Wiki Link:** https://github.com/athungathurthy/Mobile-Programming---Fall-2021/wiki/Mobile-ICP-8
-
-***
-
 Introduction to Mobile Development using Android Studio
 
 Install Android Studio https://developer.android.com/studio/index.html
